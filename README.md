@@ -55,7 +55,7 @@ Add to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-syrics = { git = "https://github.com/yourusername/syrics-rs" }
+syrics = { git = "https://github.com/sushantmoza/syrics-rs" }
 tokio = { version = "1", features = ["full"] }
 ```
 
